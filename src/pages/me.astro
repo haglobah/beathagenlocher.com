@@ -70,13 +70,13 @@ const aboutQr = await QRCode.toString(aboutUrl, {
           the summer.
         </Par>
       </Section>
-      <div class="flex items-center f-gap-xl">
-        <div class="flex justify-start f-gap-md">
+      <div class="flex items-center justify-around f-gap-xl lg:justify-start">
+        <div class="grid grid-cols-3 gap-6 lg:flex lg:f-gap-md">
           <Ol href="https://github.com/haglobah" arrow={false}>
-            <span class="i-carbon:logo-github f-w-xl f-h-xl"></span>
+            <span class="i-carbon:logo-github block size-9 lg:f-w-xl lg:f-h-xl"></span>
           </Ol>
           <Ol href="https://bsky.app/profile/beathagenlocher.com" arrow={false}>
-            <svg class="f-w-xl f-h-xl" fill="none" viewBox="0 0 64 57">
+            <svg class="block size-9 lg:f-w-xl lg:f-h-xl" fill="none" viewBox="0 0 64 57">
               <path
                 fill="currentColor"
                 d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"
@@ -85,17 +85,20 @@ const aboutQr = await QRCode.toString(aboutUrl, {
             </svg>
           </Ol>
           <Ol href="https://x.com/haglobah" arrow={false}>
-            <span class="i-carbon:logo-x f-w-xl f-h-xl"></span>
+            <span class="i-carbon:logo-x block size-9 lg:f-w-xl lg:f-h-xl"></span>
           </Ol>
           <Ol href="https://linkedin.com/in/beat-hagenlocher/" arrow={false}>
-            <span class="i-carbon:logo-linkedin f-w-xl f-h-xl"></span>
+            <span class="i-carbon:logo-linkedin block size-9 lg:f-w-xl lg:f-h-xl"></span>
           </Ol>
           <Ol href="mailto:bah@posteo.de" arrow={false}>
-            <span class="i-heroicons:envelope-solid f-w-xl f-h-xl"></span>
+            <span class="i-heroicons:envelope-solid block size-9 lg:f-w-xl lg:f-h-xl"></span>
+          </Ol>
+          <Ol href="https://calendar.app.google/khoGQJBfXMLq3xF87" arrow={false}>
+            <span class="i-heroicons:calendar-days-solid block size-9 lg:f-w-xl lg:f-h-xl"></span>
           </Ol>
         </div>
         <div
-          class="w-28 h-28 lg:w-24 lg:h-24 shrink-0 overflow-hidden rounded-xl [&>svg]:block [&>svg]:w-full [&>svg]:h-full"
+          class="size-24 shrink-0 overflow-hidden rounded-xl [&>svg]:block [&>svg]:w-full [&>svg]:h-full"
           role="img"
           aria-label={`QR code linking to ${aboutUrl}`}
           set:html={aboutQr}
