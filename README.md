@@ -2,6 +2,8 @@
 
 Welcome to my digital gardens' repository!
 
+Since November 2026 the site at beathagenlocher.com is no longer built from here: it is written and served by Flow (hotlustre's garden). This repository holds the old Astro site, which still builds, and the comment server (a Cloudflare Worker, `just deploy`).
+
 Built with—well, just take a look here: https://beathagenlocher.com/me#colophon
 
 | Command                   | Action                                              |

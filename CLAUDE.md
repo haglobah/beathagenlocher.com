@@ -142,12 +142,14 @@ Use `publish: false` to keep content in draft state.
 - **Justfile** - Task runner commands using Just
 - **.envrc** - Direnv configuration for Nix shell
 - **uno.config.ts** - UnoCSS configuration with custom design tokens
-- **public/** - Static assets (CSS, CNAME for GitHub Pages)
+- **public/** - Static assets (CSS, PDFs, favicons)
 - **bsky-post-server/** - Separate Bun server for Bluesky post handling
 
 ## Building & Deployment
 
-The site builds to `dist/` and is deployed to `beathagenlocher.com` (indicated by `public/CNAME`). The build process:
+This repository no longer deploys anywhere. Since November 2026 beathagenlocher.com is served by Flow (hotlustre's `server/garden`), from notes written there; the comment server still runs as a Cloudflare Worker at comments.beathagenlocher.com (`just deploy`).
+
+The site still builds to `dist/`, which is useful for comparing against the Flow garden. The build process:
 
 1. Collects all content from collections
 2. Generates static pages for each content entry
